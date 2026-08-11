@@ -1,0 +1,78 @@
+name: Bug report
+description: Report a reproducible problem in novel-agent
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Do not attach copyrighted books, progress files, private paths, or terminal output containing personal data. For vulnerabilities, follow SECURITY.md instead of opening a public issue.
+
+  - type: input
+    id: version
+    attributes:
+      label: novel-agent version
+      description: Run `novel-agent --version`.
+      placeholder: novel-agent 0.1.0
+    validations:
+      required: true
+
+  - type: dropdown
+    id: operating-system
+    attributes:
+      label: Operating system
+      options:
+        - Windows
+        - macOS
+        - Linux
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: python
+    attributes:
+      label: Python version
+      description: Run `python --version`.
+      placeholder: Python 3.11.9
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the observed behavior and what you expected instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+      description: Use a tiny synthetic or public-domain EPUB when a file is needed.
+      placeholder: |
+        1. Run ...
+        2. Enter ...
+        3. Observe ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Sanitized output
+      description: Remove book text, usernames, paths, and other private information first.
+      render: shell
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues for the same problem.
+          required: true
+        - label: I removed copyrighted content and personal information.
+          required: true
+        - label: I agree to follow the project's Code of Conduct.
+          required: true

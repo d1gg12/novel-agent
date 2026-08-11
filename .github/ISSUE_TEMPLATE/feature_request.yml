@@ -1,0 +1,47 @@
+name: Feature request
+description: Propose a focused improvement to novel-agent
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please explain the user problem before the proposed solution. Changes involving network access, telemetry, model calls, subprocesses, or display-code execution conflict with the current local-only boundary and need an explicit design discussion.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: User problem
+      description: What is difficult or impossible today, and who is affected?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Describe how the feature should work from a user's perspective.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Include current workarounds or smaller solutions when relevant.
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: Privacy and compatibility impact
+      description: Note effects on local-only behavior, dependencies, progress files, terminals, or EPUB compatibility.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues for a similar request.
+          required: true
+        - label: I agree to follow the project's Code of Conduct.
+          required: true
