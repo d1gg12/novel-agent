@@ -27,7 +27,7 @@ classifiers = [
 ]
 dependencies = [
     "prompt-toolkit>=3.0,<4",
-    "rich>=13,<15",
+    "rich>=13,<16",
 ]
 
 [project.optional-dependencies]
